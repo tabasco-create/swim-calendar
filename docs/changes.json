@@ -1,6 +1,22 @@
 {
  "history": [
   {
+   "at": "2026-11-28T19:07:17Z",
+   "added": [],
+   "removed": [
+    {
+     "uid": "913910@swimtopia.com",
+     "title": "NO PRACTICE - Thanksgiving Break",
+     "start": "2026-11-23",
+     "end": "2026-11-27",
+     "time": null,
+     "location": "",
+     "description": ""
+    }
+   ],
+   "changed": []
+  },
+  {
    "at": "2026-11-26T20:31:44Z",
    "added": [
     {
