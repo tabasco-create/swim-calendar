@@ -1,6 +1,41 @@
 {
  "history": [
   {
+   "at": "2026-12-08T00:46:12Z",
+   "added": [
+    {
+     "uid": "917423@swimtopia.com",
+     "title": "2026 SI Winter Age Group Championships",
+     "start": "2026-12-19",
+     "end": "2026-12-21",
+     "time": "9:30 AM",
+     "location": "Wagner Aquatic Center",
+     "description": ""
+    }
+   ],
+   "removed": [
+    {
+     "uid": "914252@swimtopia.com",
+     "title": "2026 SI SBA WAG Max Meet",
+     "start": "2026-12-04",
+     "end": "2026-12-06",
+     "time": "5:00 PM",
+     "location": "Mater Dei High School",
+     "description": ""
+    },
+    {
+     "uid": "906871@swimtopia.com",
+     "title": "2026 SI Winter Age Group Championships",
+     "start": "2026-12-19",
+     "end": "2026-12-21",
+     "time": "9:30 AM",
+     "location": "Wagner Aquatic Center",
+     "description": ""
+    }
+   ],
+   "changed": []
+  },
+  {
    "at": "2026-12-05T19:29:23Z",
    "added": [],
    "removed": [
