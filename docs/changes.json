@@ -1,6 +1,22 @@
 {
  "history": [
   {
+   "at": "2026-12-14T02:38:50Z",
+   "added": [],
+   "removed": [
+    {
+     "uid": "895761@swimtopia.com",
+     "title": "*YMCA* McGrath Marlin Invitational (All Levels)",
+     "start": "2026-12-12",
+     "end": "2026-12-12",
+     "time": "9:00 AM",
+     "location": "12006 Campo Rd, Spring Valley, CA 91978",
+     "description": "All Levels swim meet."
+    }
+   ],
+   "changed": []
+  },
+  {
    "at": "2026-12-08T00:46:12Z",
    "added": [
     {
