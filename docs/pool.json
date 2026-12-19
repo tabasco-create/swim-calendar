@@ -1,7 +1,7 @@
 {
  "ok": true,
- "checked_at": "2026-12-18T16:54:49Z",
- "updated_at": "2026-12-18T16:54:49Z",
+ "checked_at": "2026-12-19T16:02:16Z",
+ "updated_at": "2026-12-19T16:02:16Z",
  "page_url": "https://www.ymcasd.org/locations/t-claude-and-gladys-b-ryan-family-ymca/",
  "hours": [
   {
@@ -21,15 +21,8 @@
  "schedule_month": "November 2026",
  "alerts": [
   {
-   "label": "Pool Closure: Dec 14–18",
-   "text": "Due to annual cleaning and maintenance, the pool and aquatics facility at Ryan Family YMCA will be closed from Monday, December 14 through Friday December 18, 2026.",
-   "closed_from": "2026-12-14",
-   "closed_to": "2026-12-18",
-   "pool": true
-  },
-  {
    "label": "UPCOMING HOLIDAY HOURS",
-   "text": "Christmas Eve | Thursday, Dec. 24\nAll branches will close at 1:00pm (opening hours remain the same)\nChristmas Day | Friday, Dec. 25\nAll branches closed.\nNew Years Eve | Thursday, Dec. 31\nAll branches will close at 1:00pm (opening hours remain the same).\nNew Years Day | Friday, Jan. 1\nAll branches will have limited operating hours from 7:00am-1:00pm.",
+   "text": "Thursday, Dec. 24: All branches will close at 1:00pm (opening hours remain the same)\nFriday, Dec. 25: All branches closed.\nThursday, Dec. 31: All branches will close at 1:00pm (opening hours remain the same).\nFriday, Jan. 1: All branches will have limited operating hours from 7:00am-1:00pm.",
    "closed_from": "2026-12-24",
    "closed_to": "2026-12-25",
    "pool": false
@@ -46,18 +39,11 @@
  },
  "closures": [
   {
-   "title": "Pool Closure: Dec 14–18",
-   "from": "2026-12-14",
-   "to": "2026-12-18",
-   "pool": true,
-   "text": "Due to annual cleaning and maintenance, the pool and aquatics facility at Ryan Family YMCA will be closed from Monday, December 14 through Friday December 18, 2026."
-  },
-  {
    "title": "UPCOMING HOLIDAY HOURS",
    "from": "2026-12-24",
    "to": "2026-12-25",
    "pool": false,
-   "text": "Christmas Eve | Thursday, Dec. 24\nAll branches will close at 1:00pm (opening hours remain the same)\nChristmas Day | Friday, Dec. 25\nAll branches closed.\nNew Years Eve | Thursday, Dec. 31\nAll branches will close at 1:00pm (opening hours remain the same).\nNew Years Day | Friday, Jan. 1\nAll branches will have limited operating hours from 7:00am-1:00pm."
+   "text": "Thursday, Dec. 24: All branches will close at 1:00pm (opening hours remain the same)\nFriday, Dec. 25: All branches closed.\nThursday, Dec. 31: All branches will close at 1:00pm (opening hours remain the same).\nFriday, Jan. 1: All branches will have limited operating hours from 7:00am-1:00pm."
   }
  ]
 }
