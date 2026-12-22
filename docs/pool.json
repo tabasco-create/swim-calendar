@@ -1,7 +1,7 @@
 {
  "ok": true,
- "checked_at": "2026-12-21T20:26:46Z",
- "updated_at": "2026-12-21T20:26:46Z",
+ "checked_at": "2026-12-22T18:14:55Z",
+ "updated_at": "2026-12-22T18:14:55Z",
  "page_url": "https://www.ymcasd.org/locations/t-claude-and-gladys-b-ryan-family-ymca/",
  "hours": [
   {
@@ -22,7 +22,7 @@
  "alerts": [
   {
    "label": "UPCOMING HOLIDAY HOURS",
-   "text": "Thursday, Dec. 24: All branches will close at 1:00pm (opening hours remain the same)\nFriday, Dec. 25: All branches closed.\nThursday, Dec. 31: All branches will close at 1:00pm (opening hours remain the same).\nFriday, Jan. 1: All branches will have limited operating hours from 7:00am-1:00pm.",
+   "text": "Thursday, Dec. 24: All locations will close at 1:00pm\nFriday, Dec. 25: All locations closed.\nThursday, Dec. 31: All locations will close at 1:00pm\nFriday, Jan. 1: All locations open from 7:00am-1:00pm",
    "closed_from": "2026-12-24",
    "closed_to": "2026-12-25",
    "pool": false
@@ -43,7 +43,7 @@
    "from": "2026-12-24",
    "to": "2026-12-25",
    "pool": false,
-   "text": "Thursday, Dec. 24: All branches will close at 1:00pm (opening hours remain the same)\nFriday, Dec. 25: All branches closed.\nThursday, Dec. 31: All branches will close at 1:00pm (opening hours remain the same).\nFriday, Jan. 1: All branches will have limited operating hours from 7:00am-1:00pm."
+   "text": "Thursday, Dec. 24: All locations will close at 1:00pm\nFriday, Dec. 25: All locations closed.\nThursday, Dec. 31: All locations will close at 1:00pm\nFriday, Jan. 1: All locations open from 7:00am-1:00pm"
   }
  ]
 }
