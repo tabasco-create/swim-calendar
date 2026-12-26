@@ -1,7 +1,7 @@
 {
  "ok": true,
- "checked_at": "2026-12-25T17:55:43Z",
- "updated_at": "2026-12-25T17:55:43Z",
+ "checked_at": "2026-12-26T16:58:00Z",
+ "updated_at": "2026-12-26T16:58:00Z",
  "page_url": "https://www.ymcasd.org/locations/t-claude-and-gladys-b-ryan-family-ymca/",
  "hours": [
   {
@@ -37,13 +37,5 @@
    "Beginning 12/14, our Therapy pool will be getting replastered & other upgrades which will cause it to be closed until approximately late January."
   ]
  },
- "closures": [
-  {
-   "title": "UPCOMING HOLIDAY HOURS",
-   "from": "2026-12-24",
-   "to": "2026-12-25",
-   "pool": false,
-   "text": "Thursday, Dec. 24: All locations will close at 1:00pm\nFriday, Dec. 25: All locations closed.\nThursday, Dec. 31: All locations will close at 1:00pm\nFriday, Jan. 1: All locations open from 7:00am-1:00pm"
-  }
- ]
+ "closures": []
 }
