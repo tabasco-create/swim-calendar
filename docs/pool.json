@@ -1,7 +1,7 @@
 {
  "ok": true,
- "checked_at": "2026-12-28T21:40:55Z",
- "updated_at": "2026-12-28T21:40:55Z",
+ "checked_at": "2026-12-29T19:05:49Z",
+ "updated_at": "2026-12-29T19:05:49Z",
  "page_url": "https://www.ymcasd.org/locations/t-claude-and-gladys-b-ryan-family-ymca/",
  "hours": [
   {
@@ -22,10 +22,7 @@
  "alerts": [
   {
    "label": "UPCOMING HOLIDAY HOURS",
-   "text": "Thursday, Dec. 24: All locations will close at 1:00pm\nFriday, Dec. 25: All locations closed.\nThursday, Dec. 31: All locations will close at 1:00pm\nFriday, Jan. 1: All locations open from 7:00am-1:00pm",
-   "closed_from": "2026-12-24",
-   "closed_to": "2026-12-25",
-   "pool": false
+   "text": "Thursday, Dec. 31: All locations will close at 1:00pm\nFriday, Jan. 1: All locations open from 7:00am-1:00pm"
   }
  ],
  "pdf": {
